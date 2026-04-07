@@ -1,0 +1,1 @@
+# inventario-fabrica-plasticos
